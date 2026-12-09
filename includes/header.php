@@ -9,7 +9,7 @@
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="<?= BASE ?>/index.php">Auto<span>Punto</span></a>
+  <a class="brand" href="<?= BASE ?>/index.php"><img src="<?= BASE ?>/assets/img/logo.svg" alt="AutoPunto" height="38"></a>
   <nav>
     <a href="<?= BASE ?>/index.php">Tienda</a>
     <?php if ($u && in_array($u['rol'], ['mecanico','admin'], true)): ?>
@@ -18,6 +18,7 @@
     <?php if ($u && $u['rol'] === 'admin'): ?>
       <a href="<?= BASE ?>/admin/productos.php">Productos</a>
       <a href="<?= BASE ?>/admin/categorias.php">Categorías</a>
+      <a href="<?= BASE ?>/admin/usuarios.php">Usuarios</a>
     <?php endif; ?>
   </nav>
   <div class="session">
