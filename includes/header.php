@@ -5,11 +5,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= e($pageTitle ?? 'AutoPunto') ?> · AutoPunto</title>
+<link rel="icon" href="<?= BASE ?>/assets/img/logo.png">
 <link rel="stylesheet" href="<?= BASE ?>/assets/css/style.css">
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="<?= BASE ?>/index.php"><img src="<?= BASE ?>/assets/img/logo.svg" alt="AutoPunto" height="38"></a>
+  <a class="brand" href="<?= BASE ?>/index.php"><img src="<?= BASE ?>/assets/img/logo.png" alt="AutoPunto" height="52"></a>
   <nav>
     <a href="<?= BASE ?>/index.php">Tienda</a>
     <?php if ($u && in_array($u['rol'], ['mecanico','admin'], true)): ?>
